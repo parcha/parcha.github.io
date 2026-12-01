@@ -35,12 +35,26 @@ const projects: Project[] = [
       'Concurrent sequence library: the ConcTree and ConcRope, grow-only sequences with three synchronization modes — single-threaded mutable, reference-counted copy-on-write, and epoch-based RCU for lock-free reader snapshots. After Prokopec & Odersky (LCPC 2015).',
   },
   {
+    name: 'QTT+μ',
+    meta: 'Agda',
+    when: '2026 - present',
+    description:
+      'Quantitative Type Theory with (Iso-)Recursive Types. Designed a dependently typed calculus that tracks erased, linear, and unrestricted use while supporting nested datatypes and recursion through function arguments. Mechanized staged fragments in Agda and proved type preservation and strong normalization for open terms. Verified exact resource consumption on an abstract machine for representative programs, including folds over nested datatypes.',
+  },
+  {
     name: 'Agda MCP',
     href: 'https://gitlab.com/parcha/agda-mcp',
     meta: 'Rust',
     when: '2026 – present',
     description:
-    "Model Context Protocol server exposing Agda's interactive typechecker (the IOTCM protocol behind agda2-mode) as tools, so LLM agents can load modules, inspect goals and contexts, refine and auto-solve holes, and audit whole libraries. Supervises the Agda process with runtime reconfiguration and crash recovery, and speaks both the 2.8 & 2.9 wire protocols from one binary.",
+      "Model Context Protocol server exposing Agda's interactive typechecker (the IOTCM protocol behind agda2-mode) as tools, so LLM agents can load modules, inspect goals and contexts, refine and auto-solve holes, and audit whole libraries. Supervises the Agda process with runtime reconfiguration and crash recovery, and speaks both the 2.8 & 2.9 wire protocols from one binary.",
+  },
+  {
+    name: 'Local Llama',
+    meta: 'Python · C++ · Bash',
+    when: '2026 - present',
+    description:
+      'A local LLM serving and benchmarking stack built on llama.cpp, llama-swap, and ROCm, all carrying local patches. Includes a Python harness for reproducible, resumable benchmarks and paired A/B comparisons of inference builds and profile-guided optimization. Uses real request telemetry and system-level profiling to tune CPU/GPU expert placement, cache sizing, and speculative decoding for 200K+-token contexts, balancing inference throughput with desktop responsiveness.',
   },
   {
     name: 'Atlas',
